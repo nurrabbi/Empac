@@ -1,0 +1,72 @@
+.menu{
+width: 900px;
+height: 50px;
+background: url(../image/menuullia.jpg);
+float:left;
+z-index:10;
+
+}
+.menu ul{
+list-style:none;
+padding:0px;
+margin:0px;
+z-index:10;
+}
+.menu  ul li{
+display:block;
+float:left;
+z-index:10;
+
+}
+.menu li ul{display:none;
+}
+.menu ul li a{
+display:block;
+background: url(../image/menuullia.jpg);
+padding:15px 55px;
+text-decoration:none;
+color:#CFF;
+z-index:10;
+}
+.menu ul li a:hover{
+background: url(../image/menu2.jpg);
+z-index:10;
+}
+.menu li:hover ul{display:block;
+position:relative;}
+.menu li:hover ul li{
+float:none;
+}
+.menu li:hover a{background: url(../image/menuone.jpg);
+}
+.menu li:hover li a:hover{ background:#000;
+}
+.left{
+width: 200px;
+height:550px;
+background:black;
+float:left;
+}
+.right{
+	width: 690px;
+height:550px;
+background: #666;
+float:left;
+}
+.left ul{
+list-style:none;
+padding:0px;
+margin:0px;
+}
+.left  ul li{
+list-style:none;
+padding:10px 50px;
+border-bottom:1px solid gray;
+background:url(../image/menu.jpg);
+}
+.left  ul li:hover{
+border-right:2px solid gray;
+border-left:2px solid gray;
+padding:10px 50px;
+background-color:#f5f5f5;
+}

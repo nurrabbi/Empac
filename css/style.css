@@ -1,0 +1,42 @@
+*{margin:0 auto;
+}
+body{
+background: #CFF;
+}
+.wrapper{
+width: 900px;
+background: #696 ;
+}
+.header{
+width: 900px;
+height: 150px;
+background: url(../image/headerimage.jpg);
+
+}
+.head1{
+width: 600px;
+height: 250px;
+background:  #600;
+margin:0px auto;
+
+}
+
+
+.body{
+width: 900px;
+height: 600px;
+background:#666;
+}
+.footer{
+width: 900px;
+height: 70px;
+background: url(../image/footer.jpg);
+color: #FFC;
+float:center;
+}
+
+
+
+
+
+
